@@ -25,6 +25,19 @@ defmodule Day02Test do
   # Fails until you paste your accepted answer here.
   test "part 1 real input" do
     input = File.read!("inputs/day02.txt")
-    assert Day02.part1(input) == :todo
+    assert Day02.part1(input) == 3600
+  end
+
+  test "part 2 examples" do
+    assert Day02.part2("rybryb") == 32
+    assert Day02.part2("vrvbvg") == 33
+    assert Day02.part2("groovyyoyo") == 55
+    assert Day02.part2("roygbvroygbvroygbv") == 103
+  end
+
+  # Fails until you paste your accepted answer here.
+  test "part 2 real input" do
+    input = File.read!("inputs/day02.txt")
+    assert Day02.part2(input) == 5911
   end
 end
